@@ -1,8 +1,6 @@
 name: Production smoke
 run-name: ${{ inputs.notification_canary && 'Production smoke - intentional notification test' || 'Production smoke' }}
 on:
-  schedule:
-    - cron: '47 * * * *'
   workflow_dispatch:
     inputs:
       notification_canary:
